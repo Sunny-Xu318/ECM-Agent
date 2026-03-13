@@ -1,4 +1,4 @@
-# E-commerce Smart Agent
+# ECM-Agent
 
 **一个基于 LangGraph 的 AI 驱动电商智能代理系统，提供实时对话、订单查询、政策咨询和智能决策能力。**
 
@@ -23,7 +23,7 @@
 
 ## 🎯 项目概述
 
-**E-commerce Smart Agent** 是一个全栈人机协作系统，核心是基于 LangGraph 的 AI 智能代理。该系统能够理解用户意图，通过多步推理流程自动处理电商业务场景，包括：
+**ECM-Agent** 是一个全栈人机协作系统，核心是基于 LangGraph 的 AI 智能代理。该系统能够理解用户意图，通过多步推理流程自动处理电商业务场景，包括：
 
 - **智能对话**：基于 LLM 的自然语言理解和生成
 - **实时流式响应**：支持 SSE（Server-Sent Events）流式传输
